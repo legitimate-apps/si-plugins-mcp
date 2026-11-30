@@ -1,0 +1,335 @@
+{
+  "source": "https://superintelligence-plugins.com",
+  "generated_at": "2026-11-30T10:14:35Z",
+  "counts": {
+    "tools": 12,
+    "ranked": 9,
+    "categories": 6
+  },
+  "method": "https://superintelligence-plugins.com/method/",
+  "categories": [
+    {
+      "slug": "web-search",
+      "name": "Web search",
+      "blurb": "APIs and MCP servers that let an agent search the web and get ranked results or answers.",
+      "url": "https://superintelligence-plugins.com/category/web-search/"
+    },
+    {
+      "slug": "browser-automation",
+      "name": "Browser automation",
+      "blurb": "Let an agent drive a real browser: click, type, read the page, run tests.",
+      "url": "https://superintelligence-plugins.com/category/browser-automation/"
+    },
+    {
+      "slug": "docs-context",
+      "name": "Docs and library context",
+      "blurb": "Up-to-date library and API documentation fed to coding agents.",
+      "url": "https://superintelligence-plugins.com/category/docs-context/"
+    },
+    {
+      "slug": "databases",
+      "name": "Databases and data",
+      "blurb": "Query and manage databases, warehouses and spreadsheets from an agent.",
+      "url": "https://superintelligence-plugins.com/category/databases/"
+    },
+    {
+      "slug": "git-github",
+      "name": "Git and GitHub",
+      "blurb": "Repositories, pull requests, issues and version control.",
+      "url": "https://superintelligence-plugins.com/category/git-github/"
+    },
+    {
+      "slug": "media-generation",
+      "name": "Image and video",
+      "blurb": "Image, video and 3D generation and editing.",
+      "url": "https://superintelligence-plugins.com/category/media-generation/"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "github-mcp-server",
+      "name": "GitHub MCP Server",
+      "kinds": [
+        "mcp"
+      ],
+      "category": "git-github",
+      "tagline": "MCP server for agents to manage GitHub issues, PRs, repos, and workflows",
+      "vendor": null,
+      "stars": 34857,
+      "pushed_at": "2026-11-30",
+      "approval": 49,
+      "score": 42,
+      "label": "Mixed",
+      "confidence": "high",
+      "authors": 187,
+      "pos": 87,
+      "neg": 94,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-25",
+      "url": "https://superintelligence-plugins.com/tools/github-mcp-server/"
+    },
+    {
+      "slug": "context7",
+      "name": "Context7",
+      "kinds": [
+        "mcp",
+        "api"
+      ],
+      "category": "docs-context",
+      "tagline": "MCP server that gives agents up-to-date library documentation in context.",
+      "vendor": null,
+      "stars": 65674,
+      "pushed_at": "2026-11-28",
+      "approval": 85,
+      "score": 81,
+      "label": "Loved",
+      "confidence": "high",
+      "authors": 290,
+      "pos": 233,
+      "neg": 47,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-27",
+      "url": "https://superintelligence-plugins.com/tools/context7/"
+    },
+    {
+      "slug": "playwright-mcp",
+      "name": "Playwright MCP",
+      "kinds": [
+        "mcp",
+        "api"
+      ],
+      "category": "browser-automation",
+      "tagline": "MCP server exposing Playwright browser automation capabilities to agents.",
+      "vendor": null,
+      "stars": 40333,
+      "pushed_at": "2026-11-27",
+      "approval": 66,
+      "score": 60,
+      "label": "Mixed",
+      "confidence": "high",
+      "authors": 301,
+      "pos": 161,
+      "neg": 91,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-18",
+      "url": "https://superintelligence-plugins.com/tools/playwright-mcp/"
+    },
+    {
+      "slug": "chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "kinds": [
+        "mcp",
+        "plugin",
+        "api"
+      ],
+      "category": "browser-automation",
+      "tagline": "MCP server exposing Chrome DevTools debugging and inspection features to coding agents.",
+      "vendor": null,
+      "stars": 59895,
+      "pushed_at": "2026-11-30",
+      "approval": 83,
+      "score": 74,
+      "label": "Liked",
+      "confidence": "high",
+      "authors": 103,
+      "pos": 79,
+      "neg": 16,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-24",
+      "url": "https://superintelligence-plugins.com/tools/chrome-devtools-mcp/"
+    },
+    {
+      "slug": "actionbook",
+      "name": "Actionbook",
+      "kinds": [
+        "mcp",
+        "skill"
+      ],
+      "category": "browser-automation",
+      "tagline": "Lets AI agents operate websites through real, logged-in browser sessions.",
+      "vendor": "Actionbook",
+      "stars": 1633,
+      "pushed_at": "2026-10-19",
+      "approval": 100,
+      "score": 88,
+      "label": "Loved",
+      "confidence": "medium",
+      "authors": 28,
+      "pos": 28,
+      "neg": 0,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-06-11",
+      "url": "https://superintelligence-plugins.com/tools/actionbook/"
+    },
+    {
+      "slug": "dbhub",
+      "name": "DBHub",
+      "kinds": [
+        "mcp"
+      ],
+      "category": "databases",
+      "tagline": "Token-efficient MCP server that lets agents query multiple SQL databases including Postgres, MySQL, and SQLite.",
+      "vendor": "Bytebase",
+      "stars": 4024,
+      "pushed_at": "2026-11-25",
+      "approval": 100,
+      "score": 61,
+      "label": "Loved",
+      "confidence": "low",
+      "authors": 6,
+      "pos": 6,
+      "neg": 0,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-25",
+      "url": "https://superintelligence-plugins.com/tools/dbhub/"
+    },
+    {
+      "slug": "prisma",
+      "name": "Prisma",
+      "kinds": [
+        "mcp",
+        "plugin"
+      ],
+      "category": "databases",
+      "tagline": "Prisma MCP integration for Postgres management, schema migrations, SQL queries, and connection strings.",
+      "vendor": "Prisma",
+      "stars": 0,
+      "pushed_at": "2026-10-26",
+      "approval": 49,
+      "score": 27,
+      "label": "Mixed",
+      "confidence": "medium",
+      "authors": 16,
+      "pos": 8,
+      "neg": 8,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-10",
+      "url": "https://superintelligence-plugins.com/tools/prisma/"
+    },
+    {
+      "slug": "neon-mcp",
+      "name": "Neon MCP",
+      "kinds": [
+        "mcp"
+      ],
+      "category": "databases",
+      "tagline": "MCP server for agents to provision and query Neon Postgres databases",
+      "vendor": null,
+      "stars": 666,
+      "pushed_at": "2026-11-29",
+      "approval": null,
+      "score": null,
+      "label": "Not enough evidence",
+      "confidence": "none",
+      "authors": 2,
+      "pos": 1,
+      "neg": 0,
+      "indexable": false,
+      "updated": "2026-11-30",
+      "news_date": null,
+      "url": "https://superintelligence-plugins.com/tools/neon-mcp/"
+    },
+    {
+      "slug": "dataforseo",
+      "name": "DataForSEO",
+      "kinds": [
+        "mcp",
+        "api"
+      ],
+      "category": "web-search",
+      "tagline": "API that provides agents with SEO and search data such as rankings, keywords, and SERPs",
+      "vendor": null,
+      "stars": 262,
+      "pushed_at": "2026-11-02",
+      "approval": 98,
+      "score": 91,
+      "label": "Loved",
+      "confidence": "medium",
+      "authors": 55,
+      "pos": 52,
+      "neg": 1,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-03-07",
+      "url": "https://superintelligence-plugins.com/tools/dataforseo/"
+    },
+    {
+      "slug": "tavily",
+      "name": "Tavily",
+      "kinds": [
+        "mcp",
+        "plugin",
+        "api"
+      ],
+      "category": "web-search",
+      "tagline": "API for real-time web search, extraction, mapping, and crawling by agents",
+      "vendor": null,
+      "stars": 2506,
+      "pushed_at": "2026-11-18",
+      "approval": 75,
+      "score": 67,
+      "label": "Liked",
+      "confidence": "high",
+      "authors": 147,
+      "pos": 103,
+      "neg": 35,
+      "indexable": true,
+      "updated": "2026-11-30",
+      "news_date": "2026-11-23",
+      "url": "https://superintelligence-plugins.com/tools/tavily/"
+    },
+    {
+      "slug": "tandem-docs-mcp",
+      "name": "Tandem Docs MCP",
+      "kinds": [
+        "mcp"
+      ],
+      "category": "docs-context",
+      "tagline": "Remote MCP server exposing Tandem docs, install guides, SDKs, and agent setup help.",
+      "vendor": "Tandem",
+      "stars": 125,
+      "pushed_at": "2026-10-06",
+      "approval": null,
+      "score": null,
+      "label": "Not enough evidence",
+      "confidence": "none",
+      "authors": 0,
+      "pos": 0,
+      "neg": 0,
+      "indexable": false,
+      "updated": "2026-11-30",
+      "news_date": "2026-08-05",
+      "url": "https://superintelligence-plugins.com/tools/tandem-docs-mcp/"
+    },
+    {
+      "slug": "ae-mcp",
+      "name": "ae-mcp",
+      "kinds": [
+        "mcp"
+      ],
+      "category": "media-generation",
+      "tagline": "MCP connector for controlling Adobe After Effects via a local panel extension.",
+      "vendor": "JUNKDOGE-JOE",
+      "stars": 106,
+      "pushed_at": "2026-10-22",
+      "approval": null,
+      "score": null,
+      "label": "Not enough evidence",
+      "confidence": "none",
+      "authors": 1,
+      "pos": 1,
+      "neg": 0,
+      "indexable": false,
+      "updated": "2026-11-30",
+      "news_date": "2026-10-22",
+      "url": "https://superintelligence-plugins.com/tools/ae-mcp/"
+    }
+  ]
+}
