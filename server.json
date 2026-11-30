@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.legitimate-apps/si-plugins-mcp",
+  "title": "SI Plugins",
+  "description": "Developer-ranked MCP servers, Claude Code plugins/skills, and agent APIs from first-hand verdicts.",
+  "version": "0.1.0",
+  "websiteUrl": "https://superintelligence-plugins.com",
+  "repository": {
+    "url": "https://github.com/legitimate-apps/si-plugins-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "si-plugins-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
