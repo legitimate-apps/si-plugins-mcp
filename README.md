@@ -42,7 +42,6 @@ Example:
 
 Requires Node.js >= 20. No API key or environment variables are needed.
 
-> Before npm publication, replace `si-plugins-mcp` with `github:legitimate-apps/si-plugins-mcp` in the `npx` commands below.
 
 ### Claude Code
 ```bash
