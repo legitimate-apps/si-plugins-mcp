@@ -89,6 +89,14 @@ Add to `.vscode/mcp.json`:
 }
 ```
 
+### Windows
+On Windows `npx` is `npx.cmd`, so a client that starts the server without a shell can fail with `ENOENT`. If that happens, run it through `cmd` in any of the JSON configs above:
+```json
+"command": "cmd",
+"args": ["/c", "npx", "-y", "si-plugins-mcp"]
+```
+The `claude mcp add` line works as is (tested on Windows 11, Node 26).
+
 ## Measured context cost
 
 SI Plugins tracks developer complaints about heavy MCP tool schemas (for example, 51 of 56 users who judged GitHub's official MCP server on token use were negative). This server keeps both tool definitions and responses compact.
