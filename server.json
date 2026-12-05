@@ -3,7 +3,7 @@
   "name": "io.github.legitimate-apps/si-plugins-mcp",
   "title": "SI Plugins",
   "description": "Developer-ranked MCP servers, Claude Code plugins/skills, and agent APIs from first-hand verdicts.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://superintelligence-plugins.com",
   "repository": {
     "url": "https://github.com/legitimate-apps/si-plugins-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "si-plugins-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

@@ -1,6 +1,6 @@
 {
   "name": "si-plugins-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for SI Plugins: developer-ranked MCP servers, Claude Code plugins/skills, and agent APIs from first-hand Reddit, HN, and GitHub verdicts.",
   "mcpName": "io.github.legitimate-apps/si-plugins-mcp",
   "license": "MIT",
