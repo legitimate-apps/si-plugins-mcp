@@ -112,6 +112,14 @@ Measured against live `superintelligence-plugins.com` responses on 2026-11-30 us
 | `compare_tools` (2 tools) | 714 | **188** | 195 | 179 |
 | `list_categories` (all 31 categories) | 5,617 | **1,244** | 1,306 | 1,405 |
 
+## Rankings on the web
+
+The same data, browsable without an agent:
+
+- [All ranked lists](https://superintelligence-plugins.com/best/): [MCP servers](https://superintelligence-plugins.com/best/mcp-servers/), [Claude Code plugins](https://superintelligence-plugins.com/best/claude-code-plugins/), [Claude skills](https://superintelligence-plugins.com/best/claude-skills/), [lightest on context](https://superintelligence-plugins.com/best/lightest-on-context/)
+- By task: [browser automation](https://superintelligence-plugins.com/best/mcp-servers-for-browser-automation/), [web search](https://superintelligence-plugins.com/best/mcp-servers-for-web-search/), [web scraping](https://superintelligence-plugins.com/best/mcp-servers-for-web-scraping/), [memory](https://superintelligence-plugins.com/best/mcp-servers-for-memory/), [GitHub](https://superintelligence-plugins.com/best/mcp-servers-for-github/), [Postgres](https://superintelligence-plugins.com/best/mcp-servers-for-postgres/), [docs](https://superintelligence-plugins.com/best/mcp-servers-for-docs/), [code search](https://superintelligence-plugins.com/best/mcp-servers-for-code-search/)
+- [Every tool](https://superintelligence-plugins.com/tools/), with each one's verdict, quotes and alternatives
+
 ## Data source and methodology
 
 - Index: `https://superintelligence-plugins.com/data/tools.json` (fetched lazily, cached in memory for 1 hour)
